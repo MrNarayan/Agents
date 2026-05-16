@@ -1,0 +1,99 @@
+{
+  "agents": [
+    {
+      "name": "main",
+      "display_name": "Main Orchestrator",
+      "description": "Routes commands and coordinates all operations",
+      "type": "orchestrator",
+      "version": "0.1.0",
+      "status": "active",
+      "file": "main.agent.md"
+    },
+    {
+      "name": "plan",
+      "display_name": "Plan Agent",
+      "description": "Analyzes issues and creates implementation plans",
+      "type": "analyzer",
+      "version": "0.1.0",
+      "status": "active",
+      "file": "plan.agent.md",
+      "command": "plan"
+    },
+    {
+      "name": "generate",
+      "display_name": "Generate Agent",
+      "description": "Creates production-ready code from descriptions",
+      "type": "generator",
+      "version": "0.1.0",
+      "status": "active",
+      "file": "generate.agent.md",
+      "command": "generate"
+    },
+    {
+      "name": "fleet",
+      "display_name": "Fleet Agent",
+      "description": "Orchestrates parallel subagent execution",
+      "type": "orchestrator",
+      "version": "0.1.0",
+      "status": "active",
+      "file": "fleet.agent.md",
+      "command": "fleet"
+    },
+    {
+      "name": "merge",
+      "display_name": "Merge Agent",
+      "description": "Validates and merges pull requests",
+      "type": "executor",
+      "version": "0.1.0",
+      "status": "active",
+      "file": "merge.agent.md",
+      "command": "merge"
+    },
+    {
+      "name": "copilot",
+      "display_name": "Copilot Agent",
+      "description": "Interfaces with GitHub Copilot/OpenAI APIs",
+      "type": "interface",
+      "version": "0.1.0",
+      "status": "active",
+      "file": "copilot.agent.md"
+    },
+    {
+      "name": "config",
+      "display_name": "Config Agent",
+      "description": "Manages configuration and credentials",
+      "type": "utility",
+      "version": "0.1.0",
+      "status": "active",
+      "file": "config.agent.md",
+      "command": "config"
+    },
+    {
+      "name": "test",
+      "display_name": "Test Agent",
+      "description": "Generates and executes tests",
+      "type": "generator",
+      "version": "0.1.0",
+      "status": "active",
+      "file": "test.agent.md"
+    },
+    {
+      "name": "review",
+      "display_name": "Review Agent",
+      "description": "Reviews code for quality and security",
+      "type": "analyzer",
+      "version": "0.1.0",
+      "status": "active",
+      "file": "review.agent.md"
+    },
+    {
+      "name": "loganalysis",
+      "display_name": "Log Analysis Agent",
+      "description": "Analyzes logs and identifies issues",
+      "type": "analyzer",
+      "version": "0.1.0",
+      "status": "active",
+      "file": "loganalysis.agent.md"
+    }
+  ]
+}
